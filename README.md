@@ -62,8 +62,7 @@ The screenshot below shows output from compiling and running the project.
 
 ## Reflection
 
-Write 1-2 paragraphs in your own words before submitting. Describe what you learned while building the classes and array calculations, one challenge you personally encountered, and how encapsulation or object-oriented design helped. Replace this note with your own reflection so the report accurately represents your experience.
-
+While working on this project, I learned how to divide a program into classes with clear responsibilities. The Student class keeps each student record together, while the Course class stores an array of Student objects and calculates the course average and highest-credit student. I also practiced using loops and separate static methods to find the top GPA, count honors students, and add up credits. One challenge was making the calculations handle unused positions in an array safely. I used checks for null entries and validated GPA, credits, and array indexes so invalid values do not silently produce incorrect results. Encapsulation helped because the fields stay private and changes go through getters and setters, which keeps student and course data consistent.
 ## Repository Structure
 
 ```text
